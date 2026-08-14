@@ -3,9 +3,9 @@
   "ignoreDependencies": [
     "conventional-changelog-conventionalcommits",
     "eslint-config-prettier",
-    "vitest-mock-extended",
     "type-fest"
   ],
+  "ignore": ["src/**/*.mocks.ts"],
   "rules": {
     "enumMembers": "off"
   }
