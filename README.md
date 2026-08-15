@@ -1,13 +1,13 @@
-# <REPO_NAME>
+# lib-kv-storage
 
 a description
 
 ## Installation
 
-To install <REPO_NAME>, use npm:
+To install lib-kv-storage, use npm:
 
 ```bash
-npm install @oliverlorenz/<REPO_NAME>
+npm install @oliverlorenz/lib-kv-storage
 ```
 
 ## Usage
@@ -22,7 +22,7 @@ ones until they finish.
 
 ```typescript
 import Keyv from 'keyv';
-import { KvStorageService, PromiseQueueService } from '@oliverlorenz/<REPO_NAME>';
+import { KvStorageService, PromiseQueueService } from '@oliverlorenz/lib-kv-storage';
 
 const keyv = new Keyv<string>();
 const promiseQueue = PromiseQueueService.createInstance();
