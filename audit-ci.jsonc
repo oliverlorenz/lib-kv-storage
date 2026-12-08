@@ -1,5 +1,7 @@
 {
   // Fail on high severity and above
+  // Only runtime dependencies block CI; dev tooling is not shipped
+  "skip-dev": true,
   "high": true,
   "allowlist": [
     // brace-expansion and ip-address, bundled inside the `npm` CLI package that
