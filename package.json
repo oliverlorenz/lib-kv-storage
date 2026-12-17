@@ -80,7 +80,7 @@
     "publint": "^0.3.24",
     "semantic-release": "^25.0.8",
     "type-fest": "^5.8.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "typescript-strict-plugin": "^2.4.4",
     "vitest": "^4.1.10",
     "vitest-mock-extended": "^5.1.1"
